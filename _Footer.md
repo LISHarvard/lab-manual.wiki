@@ -1,1 +1,1 @@
-![Laboratory for Innovation Science Logo](https://static.hwpi.harvard.edu/files/styles/os_files_medium/public/lish/files/logo_largetext_preview.png?m=1519672879&itok=9NJOb2Hh)
+![Laboratory for Innovation Science Logo](https://static.hwpi.harvard.edu/files/styles/os_files_xxlarge/public/lish/files/full_secondarylogo_spanishgray_preview.png?m=1518450082&itok=n0T--e-p)
