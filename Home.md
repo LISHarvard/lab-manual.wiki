@@ -11,8 +11,8 @@ Make sure to follow these guidelines when creating a new project repository.
 ### Code
 Your code should be well organized and documented.
 1. When you have more than few scripts, use folders to organize your code.
-2. Avoid magic numbers. (`dogs * number_of_dog_owners` rather than `dogs * 12`)
-3. Use descriptive file, class, method, and variable names. (Not `Unititled.ipynb` or `def x()`)
+1. Avoid magic numbers. (`dogs * number_of_dog_owners` rather than `dogs * 12`)
+1. Names should be [machine-readable, human-readable, and play well with default ordering](https://speakerdeck.com/jennybc/how-to-name-files?slide=4) (YES: `2020-01-19_microbe-contest.csv`, `01_load-flight-data.R`; NO: `weiyang should not use spaces.png`, `thesewordsneedtobeseparated.ipynb`
 
 ### Data
 GitHub does not allow tracking of files over 100MB. In most cases, all data should be stored externally and the project README should include a detailed description of how to find and access the data for the project.
