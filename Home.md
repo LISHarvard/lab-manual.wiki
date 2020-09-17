@@ -6,13 +6,24 @@ All code for projects should live in this GitHub organization. We want to be abl
 Make sure to follow these guidelines when creating a new project repository.
 1. When creating a new repo, default to making the repository private. You may be working with sensitive data or code that is not yet ready for public consumption. You may make the repo public later on. Note that when you create a private repo, members of the LISH organization can still clone, pull, and commit to your repo.
 2. Each project repository is required to have a README.md. A README needs to have basic information including the purpose of the projects, how to run the code, and where to find the data.
-3. Each project repository also needs a `requirement.txt` file. This file will list all of the libraries that are required to run the code in your repo. For more details on writing and installing from a `requirements.txt` file, [see this page](https://note.nkmk.me/en/python-pip-install-requirements/).
 
 ### Code
 Your code should be well organized and documented.
 1. When you have more than few scripts, use folders to organize your code.
 1. Avoid magic numbers. (`dogs * number_of_dog_owners` rather than `dogs * 12`)
 1. Names should be [machine-readable, human-readable, and play well with default ordering](https://speakerdeck.com/jennybc/how-to-name-files?slide=4) (GOOD: `2020-01-19_microbe-contest.csv`, `01_load-flight-data.R`; BAD: `weiyang should not use spaces.png`, `thesewordsneedtobeseparated.ipynb`, `myabstract.docx`
+
+Below are some basic language-specific guidelines. 
+
+#### Python
+
+- The repository should include a `requirement.txt` file. This file will list all of the libraries that are required to run the code in your repo. For more details on writing and installing from a `requirements.txt` file, [see this page](https://note.nkmk.me/en/python-pip-install-requirements/).
+
+#### R
+
+- If the primary language for the project is R, use RStudio Projects to keep your project self-contained
+- Load packages at the very beginning of your workflow with a clearly named script (e.g. `01_load-packages.R`)
+
 
 ### Data
 GitHub does not allow tracking of files over 100MB. In most cases, all data should be stored externally and the project README should include a detailed description of how to find and access the data for the project.
