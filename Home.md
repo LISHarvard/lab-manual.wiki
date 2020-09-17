@@ -5,7 +5,7 @@ All code for projects should live in this GitHub organization. We want to be abl
 ## Projects
 Make sure to follow these guidelines when creating a new project repository.
 1. When creating a new repo, default to making the repository private. You may be working with sensitive data or code that is not yet ready for public consumption. You may make the repo public later on. Note that when you create a private repo, members of the LISH organization can still clone, pull, and commit to your repo.
-2. Each project repository is required to have a README. A README needs to have basic information including the purpose of the projects, how to run the code, and where to find the data.
+2. Each project repository is required to have a README.md. A README needs to have basic information including the purpose of the projects, how to run the code, and where to find the data.
 3. Each project repository also needs a `requirement.txt` file. This file will list all of the libraries that are required to run the code in your repo. For more details on writing and installing from a `requirements.txt` file, [see this page](https://note.nkmk.me/en/python-pip-install-requirements/).
 
 ### Code
