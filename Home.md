@@ -9,7 +9,7 @@ Make sure to follow these guidelines when creating a new project repository.
 
 ### Code
 Your code should be well organized and documented.
-1. When you have more than few scripts, use folders to organize your code.
+1. Keep code in a separate and clearly named folder (some standard names: `src`, `scripts`, `code`, `R`, `stata`)
 1. Avoid magic numbers. (`dogs * number_of_dog_owners` rather than `dogs * 12`)
 1. Names should be [machine-readable, human-readable, and play well with default ordering](https://speakerdeck.com/jennybc/how-to-name-files?slide=4) (GOOD: `2020-01-19_microbe-contest.csv`, `01_load-flight-data.R`; BAD: `weiyang should not use spaces.png`, `thesewordsneedtobeseparated.ipynb`, `myabstract.docx`
 
