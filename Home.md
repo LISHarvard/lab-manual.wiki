@@ -11,6 +11,16 @@ A project is a mid-to-long-term endeavor, such as writing a research paper or bu
 
 ### Folder Structure
 
+The following outlines a basic folder structure for all projects. 
+
+1. If a project exists on your computer, it should have its own directory
+1. Every project should have a folder for: 
+    * `data`, with subdirectories for `raw` data and intermediate data (e.g. `intermediate`,`processed`)
+    * code - e.g. `scripts`, `src`, `scripts`, `code`, `R`, `stata`
+    * `results`
+    * documents such as manuscripts, notebooks, or presentations 
+1. Use additional subdirectories as needed to organize your data or results
+
 ### Code
 Your code should be well organized and documented.
 1. Keep code in a separate and clearly named folder (some standard names: `src`, `scripts`, `code`, `R`, `stata`)
