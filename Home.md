@@ -23,6 +23,8 @@ The following outlines a basic folder structure for all projects.
 
 ### Code
 1. Write modular code - decompose your code into functions or scripts that have clearly-defined inputs and outputs. Rule of thumb: keep each script to about 100 lines and if it is longer, ask yourself if it can be broken down into more digestable chunks
+1. Include a brief comment at the top of every script explaining what it does
+1. Use relative and not absolute directory paths
 1. Avoid magic numbers. (`dogs * number_of_dog_owners` rather than `dogs * 12`)
 1. Names should be [machine-readable, human-readable, and play well with default ordering](https://speakerdeck.com/jennybc/how-to-name-files?slide=4) (GOOD: `2020-01-19_microbe-contest.csv`, `01_load-flight-data.R`; BAD: `weiyang should not use spaces.png`, `thesewordsneedtobeseparated.ipynb`, `myabstract.docx`
 
