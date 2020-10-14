@@ -19,7 +19,7 @@ The following outlines a basic folder structure for all projects.
     * code - e.g. `scripts`, `src`, `scripts`, `code`, `R`, `stata`
     * `results`
     * documents such as manuscripts, notebooks, or presentations 
-1. Use additional subdirectories as needed to organize your data or results
+1. Use additional subdirectories as needed to organize your data or results (e.g. you might want to organize raw data based on time of collection)
 
 ### Code
 Your code should be well organized and documented.
