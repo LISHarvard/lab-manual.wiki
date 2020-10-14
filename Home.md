@@ -22,8 +22,7 @@ The following outlines a basic folder structure for all projects.
 1. Use additional subdirectories as needed to organize your data or results (e.g. you might want to organize raw data based on time of collection)
 
 ### Code
-Your code should be well organized and documented.
-1. Keep code in a separate and clearly named folder (some standard names: `src`, `scripts`, `code`, `R`, `stata`)
+1. Write modular code - decompose your code into functions or scripts that have clearly-defined inputs and outputs. Rule of thumb: keep each script to about 100 lines and if it is longer, ask yourself if it can be broken down into more digestable chunks
 1. Avoid magic numbers. (`dogs * number_of_dog_owners` rather than `dogs * 12`)
 1. Names should be [machine-readable, human-readable, and play well with default ordering](https://speakerdeck.com/jennybc/how-to-name-files?slide=4) (GOOD: `2020-01-19_microbe-contest.csv`, `01_load-flight-data.R`; BAD: `weiyang should not use spaces.png`, `thesewordsneedtobeseparated.ipynb`, `myabstract.docx`
 
