@@ -3,9 +3,13 @@
 All code for projects should live in this GitHub organization. We want to be able to have a central location to find ongoing and past lab projects, with easily accessible code and data. The principles outlined in this manual draw in part on [Good Enough Practices in Scientific Computing](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510). 
 
 ## Projects
-Make sure to follow these guidelines when creating a new project repository.
+
+A project is a mid-to-long-term endeavor, such as writing a research paper or building a substantial new dataset. Conversely, this does not include exploratory analysis or projects that are expected to have a short lifespan. Each project has one Github repository, and each repository has one project. Follow the following guidelines when creating a new project repository.
+
 1. When creating a new repo, default to making the repository private. You may be working with sensitive data or code that is not yet ready for public consumption. You may make the repo public later on. Note that when you create a private repo, members of the LISH organization can still clone, pull, and commit to your repo.
 2. Each project repository is required to have a README.md. A README needs to have basic information including the purpose of the projects, how to run the code, and where to find the data.
+
+### Folder Structure
 
 ### Code
 Your code should be well organized and documented.
