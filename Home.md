@@ -1,6 +1,6 @@
 # LISH Lab Manual
 
-All code for projects should live in this GitHub organization. We want to be able to have a central location to find ongoing and past lab projects, with easily accessible code and data. 
+All code for projects should live in this GitHub organization. We want to be able to have a central location to find ongoing and past lab projects, with easily accessible code and data. The principles outlined in this manual draw in part on [Good Enough Practices in Scientific Computing](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510). 
 
 ## Projects
 Make sure to follow these guidelines when creating a new project repository.
