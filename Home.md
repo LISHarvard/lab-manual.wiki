@@ -34,7 +34,7 @@ Below are some basic language-specific guidelines.
 
 #### Python
 
-- The repository should include a `requirement.txt` file. This file will list all of the libraries that are required to run the code in your repo. For more details on writing and installing from a `requirements.txt` file, [see this page](https://note.nkmk.me/en/python-pip-install-requirements/).
+- The repository should include a `requirements.txt` file. This file will list all of the libraries that are required to run the code in your repo. For more details on writing and installing from a `requirements.txt` file, [see this page](https://note.nkmk.me/en/python-pip-install-requirements/).
 
 #### R
 
