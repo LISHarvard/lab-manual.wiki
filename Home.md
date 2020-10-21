@@ -29,7 +29,7 @@ The following outlines a basic folder structure for all projects.
 1. Use relative and not absolute directory paths
 1. Write modular code - decompose your code into functions or scripts that have clearly-defined inputs and outputs. Rule of thumb: keep each script to 100-200 lines and if it is longer, ask yourself if it can be broken down into more digestable chunks
 1. Write unit tests to do automatic checks that your code is doing what you think it is
-
+1. Make dependencies and requirements explicit
 Below are some basic language-specific guidelines. 
 
 #### Python
