@@ -16,7 +16,7 @@ The following outlines a basic folder structure for all projects.
 1. If a project exists on your computer, it should have its own directory
 1. Every project should have a folder for: 
     * `data`, with subdirectories for `raw` data and intermediate data (e.g. `intermediate`,`processed`)
-    * code - e.g. `scripts`, `src`, `scripts`, `code`, `R`, `stata`
+    * code - e.g. `scripts`, `src`, `code`, `R`, `stata`
     * `results`
     * documents such as manuscripts, notebooks, or presentations 
 1. Use additional subdirectories as needed to organize your data or results (e.g. you might want to organize raw data based on time of collection)
