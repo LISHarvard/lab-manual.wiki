@@ -21,12 +21,14 @@ The following outlines a basic folder structure for all projects.
     * documents such as manuscripts, notebooks, or presentations 
 1. Use additional subdirectories as needed to organize your data or results (e.g. you might want to organize raw data based on time of collection)
 
+
 ### Code
-1. Write modular code - decompose your code into functions or scripts that have clearly-defined inputs and outputs. Rule of thumb: keep each script to about 100 lines and if it is longer, ask yourself if it can be broken down into more digestable chunks
-1. Include a brief comment at the top of every script explaining what it does
+
+1. Start every script with a brief comment explaining what it does
+1. Use meaningful names for variables and functions, and abbreviations only when you are confident a reader will understand them (e.g. `income_percapita` or `income_percap` but not `income_pc`)
 1. Use relative and not absolute directory paths
-1. Avoid magic numbers. (`dogs_per_owner * number_of_owners` rather than `dogs_per_owner * 12`)
-1. Names should be [machine-readable, human-readable, and play well with default ordering](https://speakerdeck.com/jennybc/how-to-name-files?slide=4) (GOOD: `2020-01-19_microbe-contest.csv`, `01_load-flight-data.R`; BAD: `weiyang should not use spaces.png`, `thesewordsneedtobeseparated.ipynb`, `myabstract.docx`
+1. Write modular code - decompose your code into functions or scripts that have clearly-defined inputs and outputs. Rule of thumb: keep each script to 100-200 lines and if it is longer, ask yourself if it can be broken down into more digestable chunks
+1. Write unit tests to do automatic checks that your code is doing what you think it is
 
 Below are some basic language-specific guidelines. 
 
@@ -36,9 +38,17 @@ Below are some basic language-specific guidelines.
 
 #### R
 
-- If the primary language for the project is R, use RStudio Projects to keep your project self-contained
+- If the primary language for the project is R, use RStudio Projects to keep your project self-contained (RStudio Projects and the `here` package make it easy to work with relative directories in R)
 - Load packages at the very beginning of your workflow with a clearly named script (e.g. `01_load-packages.R`)
 
+## File Names
 
-### Data
+1. Machine-readable
+1. Human-readable
+1. Plays well with default ordering
+
+
+
+
+## Data
 GitHub does not allow tracking of files over 100MB. In most cases, all data should be stored externally and the project README should include a detailed description of how to find and access the data for the project.
