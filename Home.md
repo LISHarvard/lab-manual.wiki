@@ -1,6 +1,10 @@
 # LISH Lab Manual
 
-All code for projects should live in this GitHub organization. We want to be able to have a central location to find ongoing and past lab projects, with easily accessible code and data. The principles outlined in this manual draw in part on [Good Enough Practices in Scientific Computing](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510). 
+Computing is an essential part of the research we do at LISH. Good computing practices therefore help us to meet the scientific standards that we aspire to. However, project management can be a complex and daunting process, sometimes seeming to require costly investment in learning new tools with vastly more functionality than the typical project requires. 
+
+This iteration of the LISH Lab Manual recognizes that tension and focuses on ["Good Enough Practices in Scientific Computing"](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510). The goal is to enumerate practices and standards that any researcher can adopt with minimal difficulty and immediate payoffs for yourself and your collaborators (especially *your future self*!).
+
+Change, big or small, can be a pain, especially when it comes to something as personal as one's workflow. This is why you'll notice that most, if not all, of the guidelines listed here do not require you to learn any new computing tools. They are focused on the organization of projects - like making sure that items are clearly named and placed where you'd expect to find them. While part of the goal here is to make life easier for the people who use your code or data, hopefully you'll find that this makes your life and research a little bit easier too 🙂 
 
 ## Projects
 
