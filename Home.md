@@ -48,7 +48,10 @@ Here are some basic language-specific guidelines.
 
 ## File Names
 
-1. Machine-readable
+- Machine-readable
+  + Avoid spaces, punctuation, accented characters. Don't use upper/lower case to distinguish file names (e.g. "Foo" and "foo")
+  + Underscore "_" to delimit units of metadata and hyphen "-" to delimit words so your eyes don't bleed
+  + Good: `2020-03-08_nasa-jet-engine-contest.csv`, `01_load-flight-data.R`; Bad: `weiyang should not use spaces.png`, `thesewordsneedtobeseparated.ipynb`
 1. Human-readable
 1. Plays well with default ordering
 
