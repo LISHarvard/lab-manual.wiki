@@ -57,13 +57,8 @@ Here are some basic language-specific guidelines.
   + Good:`01_remove-duplicates.R`, `02_standardize-last-names.R`; Bad: `01_clean-data.R`, `02_clean-data.R`
 - Plays well with default ordering
   + Put something numeric first - either date or logical ordering
-  + If dates, use YYYY-MM-DD (ISO 8601 standard)
-  + If non-date number, left pad with zeros e.g. `01`, `02`, otherwise you get `10.R`, `1.R`, `2.R` instead of `01.R`, `02.R`, `10.R`
-  + `2020-03-08_nasa-jet-engine-contest.csv` not `03-08-2020.nasa-jet-engine-contest.csv`; `04_filter-europe.R` not `4_filter-europe.R`
-
-
-
-
+  + If dates, use YYYY-MM-DD (ISO 8601 standard). `2020-03-08_nasa-jet-engine-contest.csv` not `03-08-2020.nasa-jet-engine-contest.csv`; 
+  + If non-date number, left pad with zeros e.g. `04_filter-europe.R` not `4_filter-europe.R`. Otherwise the computer will arrange the files as `10.R`, `1.R`, `2.R` instead of `01.R`, `02.R`,..., `10.R`
 
 
 ## Data
