@@ -43,7 +43,7 @@ Here are some basic language-specific guidelines.
 
 #### R
 
-- If the primary language for the project is R, use RStudio Projects to keep your project self-contained (RStudio Projects and the `here` package make it easy to work with relative directories in R)
+- If the primary language for the project is R, use [RStudio Projects](https://support.rstudio.com/hc/en-us/articles/200526207-Using-Projects) to keep your project self-contained (RStudio Projects and the [`here`](https://github.com/jennybc/here_here) package make it easy to work with relative directories in R)
 - Load packages at the very beginning of your workflow with a clearly named script (e.g. `01_load-packages.R`)
 
 ## File Names
@@ -62,6 +62,15 @@ Here are some basic language-specific guidelines.
   + If dates, use YYYY-MM-DD (ISO 8601 standard). `2020-03-08_nasa-jet-engine-contest.csv` not `03-08-2020.nasa-jet-engine-contest.csv`; 
   + If non-date number, left pad with zeros e.g. `04_filter-europe.R` not `4_filter-europe.R`. Otherwise the computer will arrange the files as `10.R`, `1.R`, `2.R` instead of `01.R`, `02.R`,..., `10.R`
 
+
+## Wanna get fancy?
+
+If you'd like to explore the use of more sophisticated tools to manage your code and data, feel free to do so! These aren't part of the standard requirements at LISH yet, but you are more than welcome to pick them up and teach them to the rest of us! Just remember to make it clear in your README how they fit into your workflow. 
+
+Here are some tools you might wanna explore: 
+
+- Language-agnostic: [GNU Make](https://www.gnu.org/software/make/)
+- R: [`renv`](https://rstudio.github.io/renv/articles/renv.html) for managing package dependencies, [`drake`](https://github.com/ropensci/drake) or [`targets`](https://github.com/wlandau/targets) for Make-like tools within R
 
 ## Data
 GitHub does not allow tracking of files over 100MB. In most cases, all data should be stored externally and the project README should include a detailed description of how to find and access the data for the project.
