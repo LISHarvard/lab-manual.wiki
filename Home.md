@@ -52,9 +52,11 @@ Here are some basic language-specific guidelines.
   + Avoid spaces, punctuation, accented characters. Don't use upper/lower case to distinguish file names (e.g. "Foo" and "foo")
   + Underscore "_" to delimit units of metadata and hyphen "-" to delimit words so your eyes don't bleed
   + Good: `2020-03-08_nasa-jet-engine-contest.csv`, `01_load-flight-data.R`; Bad: `weiyang should not use spaces.png`, `thesewordsneedtobeseparated.ipynb`
+
 - Human-readable
   + Easy to figure out what something is just by looking at its name
   + Good:`01_remove-duplicates.R`, `02_standardize-last-names.R`; Bad: `01_clean-data.R`, `02_clean-data.R`
+
 - Plays well with default ordering
   + Put something numeric first - either date or logical ordering
   + If dates, use YYYY-MM-DD (ISO 8601 standard). `2020-03-08_nasa-jet-engine-contest.csv` not `03-08-2020.nasa-jet-engine-contest.csv`; 
