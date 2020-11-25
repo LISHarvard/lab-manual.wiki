@@ -46,6 +46,10 @@ Here are some basic language-specific guidelines.
 - If the primary language for the project is R, use [RStudio Projects](https://support.rstudio.com/hc/en-us/articles/200526207-Using-Projects) to keep your project self-contained (RStudio Projects and the [`here`](https://github.com/jennybc/here_here) package make it easy to work with relative directories in R)
 - Load packages at the very beginning of your workflow with a clearly named script (e.g. `01_load-packages.R`)
 
+#### Stata
+- If the primary language for the project is Stata, the code and data for your analysis should be kept in distinct locations. Keeping the analysis separate will make it easier to create a standalone replication package when the project is complete. 
+- For your analysis, create a separate folders for the data, scripts, and the results. The data folder should include raw (input) data and is read-only. The scripts folder includes all scripts and libraries to run the analyses, and the results folder contains all final output, including tables and figures and can be linked to a LaTeX document. Lastly, you can create a master script, e.g., run.do, to execute the entire analysis. 
+
 ## File Names
 
 - Machine-readable
