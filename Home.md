@@ -30,7 +30,7 @@ The following outlines a basic folder structure for all projects.
 
 1. Start every script with a brief comment explaining what it does
 1. Use meaningful names for variables and functions, and abbreviations only when you are confident a reader will understand them (e.g. `income_percapita` or `income_percap` but not `income_pc`)
-1. It's not always possible to write code that's easily readable. In such situations, write succinct comments
+1. It's not always possible to write code that's easily readable. In such situations, write succinct comments. The goal is that you should be able to understand your code if you came back to it after 6 months of not looking at it
 1. Use relative and not absolute directory paths
 1. Write modular code - decompose your code into functions or scripts that have clearly-defined inputs and outputs. Rule of thumb: keep each script to 100-200 lines and if it is longer, ask yourself if it can be broken down into more digestable chunks
 1. Write unit tests to do automatic checks that your code is doing what you think it is
