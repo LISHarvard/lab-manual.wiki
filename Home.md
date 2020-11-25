@@ -22,7 +22,7 @@ The following outlines a basic folder structure for all projects.
     * `data`, with subdirectories for `raw` data and intermediate data (e.g. `intermediate`,`processed`)
     * code - e.g. `scripts`, `src`, `code`, `R`, `stata`
     * `results`
-    * documents such as manuscripts, notebooks, or presentations 
+    * `documents` such as manuscripts, notebooks, or presentations 
 1. Use additional subdirectories as needed to organize your data or results (e.g. you might want to organize raw data based on time of collection)
 
 
