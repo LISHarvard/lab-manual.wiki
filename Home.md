@@ -49,7 +49,7 @@ Here are some basic language-specific guidelines.
 #### Stata
 - If the primary language for the project is Stata, the code and data for your analysis should be kept in distinct locations. Keeping the analysis separate will make it easier to create a standalone replication package when the project is complete 
 - For your analysis, create a separate folders for the data, scripts, and the results. The data folder should include raw (input) data and is read-only. The scripts folder includes all scripts and libraries to run the analyses, and the results folder contains all final output, including tables and figures and can be linked to a LaTeX document. Lastly, you can create a master script, e.g., run.do, to execute the entire analysis 
-- For additional useful coding tips and helpful links, click this [`link`](https://reifjulian.github.io/guide/#stata_coding_tips) 
+- For additional useful coding tips and helpful links, click [`here`](https://reifjulian.github.io/guide/#stata_coding_tips) for Julian Reif's Stata Coding Guide.
 
 ## File Names
 
