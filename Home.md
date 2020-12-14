@@ -67,6 +67,7 @@ Here are some basic language-specific guidelines.
   + If dates, use YYYY-MM-DD (ISO 8601 standard). `2020-03-08_nasa-jet-engine-contest.csv` not `03-08-2020.nasa-jet-engine-contest.csv`; 
   + If non-date number, left pad with zeros e.g. `04_filter-europe.R` not `4_filter-europe.R`. Otherwise the computer will arrange the files as `10.R`, `1.R`, `2.R` instead of `01.R`, `02.R`,..., `10.R`
 
+Inspired by Jenny Bryan's ["How to name files" slides](https://speakerdeck.com/jennybc/how-to-name-files?slide=1)
 
 ## Wanna get fancy?
 
