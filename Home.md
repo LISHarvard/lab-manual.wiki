@@ -41,6 +41,7 @@ Here are some basic language-specific guidelines.
 #### Python
 
 - The repository should include a `requirements.txt` file. This file will list all of the libraries that are required to run the code in your repo. You should also pin the version of the package you are using. For example, `python-dateutil==2.8.1`. For more details on writing and installing from a `requirements.txt` file, [see this page](https://note.nkmk.me/en/python-pip-install-requirements/).
+- The repository should also include a `.gitignore` file. This file will list file names, folder names, or extensions that you do not want to push to GitHub. This is great for excluding data, since we never want to store large amounts (or really any amount) of data on GitHub. It is also a great way to avoid pushing sensitive information, such as `.env` files. (Read more about `.gitignore` files here.)[https://www.freecodecamp.org/news/gitignore-what-is-it-and-how-to-add-to-repo/]
 
 #### R
 
