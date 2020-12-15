@@ -21,7 +21,7 @@ The following outlines a basic folder structure for all projects.
 2. Every project should have a folder for: 
     * `data`, with subdirectories for `raw` data and intermediate data (e.g. `intermediate`,`processed`)
     * code - e.g. `scripts`, `src`, `code`, `R`, `stata`
-    * `results`
+    * `results` such as figures or tables that you may include in your documents
     * `documents` such as manuscripts, notebooks, or presentations 
 3. Use additional subdirectories as needed to organize your data or results (e.g. you might want to organize raw data based on time of collection)
 4. The repository should also include a `.gitignore` file. This file will list file names, folder names, or extensions that you do not want to push to GitHub. This is great for excluding data, since we never want to store large amounts (or really any amount) of data on GitHub. It is also a great way to avoid pushing sensitive information, such as `.env` files. [Read more about `.gitignore` files here.](https://www.freecodecamp.org/news/gitignore-what-is-it-and-how-to-add-to-repo/)
